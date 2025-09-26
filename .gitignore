@@ -1,0 +1,13 @@
+/node_modules
+/dist
+/build
+/coverage
+/logs
+/tmp
+/cache
+/temp
+/backup
+/backup
+env*
+.env
+.env.local
